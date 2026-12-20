@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflow — favorites, exports & outreach templates | GrantSignal</title>
+<meta name="description" content="Save investors, export CSV shortlists, use cold-email templates and a follow-up tracker.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#071633',2:'#0b2a5b'},brand:{DEFAULT:'#10b981',dark:'#059669',light:'#34d399'}},fontFamily:{sans:['Inter','system-ui','sans-serif']},boxShadow:{card:'0 10px 30px rgba(7,22,51,.08)',btn:'0 8px 20px rgba(16,185,129,.35)'},borderRadius:{card:'18px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+@layer base{
+ html{@apply scroll-smooth}
+ body{@apply m-0 font-sans text-slate-900 bg-[#f6f8fc] leading-relaxed antialiased}
+ a{@apply text-blue-600 no-underline hover:underline}
+ h1{@apply text-3xl md:text-[44px] font-extrabold tracking-tight leading-tight text-navy mb-3}
+ h2{@apply text-[30px] font-bold tracking-tight text-navy mb-2}
+ h3{@apply text-navy font-semibold}
+}
+@layer components{
+ /* shadcn/ui-style: button / badge / card / table, HyperUI-inspired layout */
+ nav{@apply flex items-center justify-between gap-5 px-[5%] py-3.5 bg-white/90 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50}
+ .logo{@apply text-[22px] font-extrabold tracking-tight text-navy whitespace-nowrap}
+ .logo span{@apply text-brand}
+ .navlinks{@apply hidden md:flex gap-6 flex-wrap}
+ .navlinks a{@apply text-slate-700 font-semibold text-sm hover:text-blue-600 hover:no-underline}
+ .btn{@apply inline-flex items-center justify-center whitespace-nowrap rounded-xl px-6 py-3 text-sm font-bold text-white shadow-btn transition-all hover:-translate-y-0.5 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;background:linear-gradient(135deg,#10b981,#059669)}
+ .hero{@apply relative overflow-hidden text-white text-center px-[5%] py-16 md:py-[92px] md:pb-[72px];background:radial-gradient(900px 420px at 85% -10%,rgba(16,185,129,.45),transparent 60%),radial-gradient(700px 380px at 10% 110%,rgba(37,99,235,.55),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+ .hero h1{@apply text-white text-4xl md:text-[58px] leading-[1.06] max-w-[900px] mx-auto my-5}
+ .hero p{@apply text-slate-300 text-lg md:text-[19px] max-w-[720px] mx-auto mb-8}
+ .pagehero{@apply text-white rounded-[22px] px-6 py-9 md:px-[42px] md:py-12 mb-9 shadow-card;background:radial-gradient(800px 340px at 85% -20%,rgba(16,185,129,.45),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+ .pagehero h1{@apply text-white}
+ .pagehero .sub{@apply text-slate-300 mb-0}
+ .eyebrow{@apply inline-flex items-center rounded-full border border-emerald-400/40 bg-emerald-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-emerald-200}
+ .stats{@apply flex flex-wrap justify-center gap-4 mt-12}
+ .stat{@apply min-w-[140px] flex-1 md:flex-none md:min-w-[160px] rounded-2xl border border-white/15 bg-white/10 px-8 py-[18px] backdrop-blur}
+ .stat b{@apply block text-3xl font-extrabold tracking-tight}
+ .stat span{@apply text-[13px] text-slate-300}
+ .wrap{@apply max-w-[1060px] mx-auto px-[5%] py-11 md:py-[60px]}
+ .sub{@apply text-slate-500 text-[17px] mb-7 max-w-[760px]}
+ .panel{@apply rounded-card border border-slate-200 bg-white px-6 py-2.5 shadow-card}
+ .row{@apply flex flex-col items-start gap-2 md:flex-row md:items-center md:justify-between md:gap-[18px] px-1.5 py-[18px] border-b border-slate-100 rounded-lg transition-colors last:border-0 hover:bg-slate-50}
+ .muted{@apply text-slate-500 text-sm}
+ .right{@apply md:text-right whitespace-nowrap font-bold text-navy}
+ .badge{@apply inline-flex items-center rounded-full bg-blue-100 px-3 py-0.5 text-xs font-bold text-blue-700}
+ .badge.hot{@apply bg-red-100 text-red-700}
+ .grid{@apply grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3}
+ .card{@apply rounded-card border border-slate-200 bg-white p-[22px] shadow-card transition-all hover:-translate-y-1 hover:border-blue-200}
+ .feat{@apply grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3 mt-2 mb-[52px]}
+ .cta{@apply text-center text-white rounded-[22px] px-6 py-[52px] mt-[52px] shadow-card;background:radial-gradient(600px 260px at 50% -40%,rgba(16,185,129,.35),transparent),linear-gradient(135deg,#071633,#0b2a5b)}
+ .cta h2{@apply text-white}
+ .cta .sub{@apply text-slate-300 mx-auto}
+ details{@apply bg-white border border-slate-200 rounded-2xl px-[22px] py-[18px] mb-3 shadow-sm}
+ summary{@apply font-bold cursor-pointer text-navy}
+ table{@apply w-full border-collapse bg-white rounded-card overflow-hidden shadow-card text-sm}
+ th{@apply bg-navy text-white text-left px-4 py-3.5 text-[13px] uppercase tracking-wide}
+ td{@apply px-4 py-3.5 border-b border-slate-100}
+ tr:hover td{@apply bg-slate-50}
+ footer{@apply text-center text-slate-400 text-sm px-[5%] py-11 border-t border-slate-200 bg-white mt-5}
+ footer a{@apply text-slate-500 font-semibold}
+}
+</style><link rel="canonical" href="https://grants.vertex.us.kg/workflow.html"><link rel="icon" href="favicon.svg"><meta property="og:title" content="GrantSignal Workflow"><meta property="og:type" content="website"><meta property="og:url" content="https://grants.vertex.us.kg/workflow.html"><meta name="twitter:card" content="summary_large_image"></head>
+<body>
+<nav><a class="logo" href="index.html">Grant<span>Signal</span></a><div class="navlinks"><a href="grants-for-startups.html">Grants</a><a href="pre-seed-investors.html">Pre-seed investors</a><a href="proptech-investors.html">PropTech</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a></div></nav>
+<main style="max-width:880px;margin:0 auto;padding:32px 5% 64px">
+<section class="pagehero"><span class="eyebrow">Light workflow · early access</span><h1>From shortlist to sent</h1><p class="sub">Save investors, export a CSV, send with a proven template, track follow-ups. No CRM required.</p></section>
+<section style="background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(7,22,51,.08);margin-bottom:24px">
+<h2>★ Favorites</h2><p>Saved in this browser (localStorage). Add a firm:</p>
+<p><input id="favName" placeholder="Firm name" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px"> <input id="favPitch" placeholder="Pitch link (optional)" style="padding:10px;border:1px solid #cbd5e1;border-radius:10px"> <button class="btn" onclick="addFav()">Save</button></p>
+<ul id="favList"></ul>
+<p><button class="btn" onclick="exportCsv()">Export favorites as CSV</button> <button class="btn" onclick="downloadTracker()">Download follow-up tracker (CSV)</button></p>
+</section>
+<section style="background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(7,22,51,.08)">
+<h2>Cold-email templates</h2>
+<h3>1 · Deadline-led</h3><pre style="white-space:pre-wrap;background:#f6f8fc;padding:16px;border-radius:12px">Subject: [Company] — [stage] round closing [date]
+
+Hi [Name], we are raising [amount] at [stage] and closing on [date]. [One-line traction]. Given [Firm]'s focus on [focus], a 15-minute look may be worthwhile. Deck: [link]. Happy to send metrics ahead.</pre>
+<h3>2 · Fit-led</h3><pre style="white-space:pre-wrap;background:#f6f8fc;padding:16px;border-radius:12px">Subject: [Company] fits [Firm]'s [focus] thesis
+
+Hi [Name], [Company] builds [product] for [customer]; [traction metric]. Your investment in [portfolio company] is why I am writing. Open to a short intro this week?</pre>
+<h3>3 · Grant / accelerator follow-up</h3><pre style="white-space:pre-wrap;background:#f6f8fc;padding:16px;border-radius:12px">Subject: Following up — [Program] application [date]
+
+Hi [Name], we applied to [Program] ahead of the [deadline] cutoff. [One-line milestone since applying]. Is there anything else the review team needs from us?</pre>
+</section>
+<footer style="margin-top:32px;color:#64748b;font-size:14px">Early access · <a href="pricing.html">See plans &amp; quotas</a> · <a href="index.html">GrantSignal</a></footer>
+</main>
+<script>
+const KEY='grantsignal-favorites';
+const load=()=>JSON.parse(localStorage.getItem(KEY)||'[]');
+const save=f=>localStorage.setItem(KEY,JSON.stringify(f));
+function render(){const f=load();document.getElementById('favList').innerHTML=f.map((x,i)=>'<li>'+x.name+(x.pitch?' — <a href="'+x.pitch+'">pitch</a>':'')+' <button onclick="delFav('+i+')">remove</button></li>').join('')||'<li>No favorites yet.</li>';}
+function addFav(){const n=document.getElementById('favName').value.trim();if(!n)return;const f=load();f.push({name:n,pitch:document.getElementById('favPitch').value.trim(),saved:new Date().toISOString().slice(0,10)});save(f);render();}
+function delFav(i){const f=load();f.splice(i,1);save(f);render();}
+function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv'}));a.download=name;a.click();}
+function exportCsv(){const rows=[['firm','pitch_url','saved_date'],...load().map(x=>[x.name,x.pitch,x.saved])];dl('grantsignal-favorites.csv',rows.map(r=>r.map(c=>'"'+String(c).replaceAll('"','""')+'"').join(',')).join('\n'));}
+function downloadTracker(){dl('grantsignal-followup-tracker.csv','firm,contact,pitch_url,sent_date,followup_date,status,notes\n');}
+render();
+</script></body></html>
