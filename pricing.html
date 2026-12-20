@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — GrantSignal</title>
+<meta name="description" content="GrantSignal early access pricing: Free, $59, $99 and $349 plans with annual anchors and investor export quotas.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#071633',2:'#0b2a5b'},brand:{DEFAULT:'#10b981',dark:'#059669',light:'#34d399'}},fontFamily:{sans:['Inter','system-ui','sans-serif']},boxShadow:{card:'0 10px 30px rgba(7,22,51,.08)',btn:'0 8px 20px rgba(16,185,129,.35)'},borderRadius:{card:'18px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+@layer base{
+ html{@apply scroll-smooth}
+ body{@apply m-0 font-sans text-slate-900 bg-[#f6f8fc] leading-relaxed antialiased}
+ a{@apply text-blue-600 no-underline hover:underline}
+ h1{@apply text-3xl md:text-[44px] font-extrabold tracking-tight leading-tight text-navy mb-3}
+ h2{@apply text-[30px] font-bold tracking-tight text-navy mb-2}
+ h3{@apply text-navy font-semibold}
+}
+@layer components{
+ /* shadcn/ui-style: button / badge / card / table, HyperUI-inspired layout */
+ nav{@apply flex items-center justify-between gap-5 px-[5%] py-3.5 bg-white/90 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50}
+ .logo{@apply text-[22px] font-extrabold tracking-tight text-navy whitespace-nowrap}
+ .logo span{@apply text-brand}
+ .navlinks{@apply hidden md:flex gap-6 flex-wrap}
+ .navlinks a{@apply text-slate-700 font-semibold text-sm hover:text-blue-600 hover:no-underline}
+ .btn{@apply inline-flex items-center justify-center whitespace-nowrap rounded-xl px-6 py-3 text-sm font-bold text-white shadow-btn transition-all hover:-translate-y-0.5 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;background:linear-gradient(135deg,#10b981,#059669)}
+ .hero{@apply relative overflow-hidden text-white text-center px-[5%] py-16 md:py-[92px] md:pb-[72px];background:radial-gradient(900px 420px at 85% -10%,rgba(16,185,129,.45),transparent 60%),radial-gradient(700px 380px at 10% 110%,rgba(37,99,235,.55),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+ .hero h1{@apply text-white text-4xl md:text-[58px] leading-[1.06] max-w-[900px] mx-auto my-5}
+ .hero p{@apply text-slate-300 text-lg md:text-[19px] max-w-[720px] mx-auto mb-8}
+ .pagehero{@apply text-white rounded-[22px] px-6 py-9 md:px-[42px] md:py-12 mb-9 shadow-card;background:radial-gradient(800px 340px at 85% -20%,rgba(16,185,129,.45),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+ .pagehero h1{@apply text-white}
+ .pagehero .sub{@apply text-slate-300 mb-0}
+ .eyebrow{@apply inline-flex items-center rounded-full border border-emerald-400/40 bg-emerald-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-emerald-200}
+ .stats{@apply flex flex-wrap justify-center gap-4 mt-12}
+ .stat{@apply min-w-[140px] flex-1 md:flex-none md:min-w-[160px] rounded-2xl border border-white/15 bg-white/10 px-8 py-[18px] backdrop-blur}
+ .stat b{@apply block text-3xl font-extrabold tracking-tight}
+ .stat span{@apply text-[13px] text-slate-300}
+ .wrap{@apply max-w-[1060px] mx-auto px-[5%] py-11 md:py-[60px]}
+ .sub{@apply text-slate-500 text-[17px] mb-7 max-w-[760px]}
+ .panel{@apply rounded-card border border-slate-200 bg-white px-6 py-2.5 shadow-card}
+ .row{@apply flex flex-col items-start gap-2 md:flex-row md:items-center md:justify-between md:gap-[18px] px-1.5 py-[18px] border-b border-slate-100 rounded-lg transition-colors last:border-0 hover:bg-slate-50}
+ .muted{@apply text-slate-500 text-sm}
+ .right{@apply md:text-right whitespace-nowrap font-bold text-navy}
+ .badge{@apply inline-flex items-center rounded-full bg-blue-100 px-3 py-0.5 text-xs font-bold text-blue-700}
+ .badge.hot{@apply bg-red-100 text-red-700}
+ .grid{@apply grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3}
+ .card{@apply rounded-card border border-slate-200 bg-white p-[22px] shadow-card transition-all hover:-translate-y-1 hover:border-blue-200}
+ .feat{@apply grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3 mt-2 mb-[52px]}
+ .cta{@apply text-center text-white rounded-[22px] px-6 py-[52px] mt-[52px] shadow-card;background:radial-gradient(600px 260px at 50% -40%,rgba(16,185,129,.35),transparent),linear-gradient(135deg,#071633,#0b2a5b)}
+ .cta h2{@apply text-white}
+ .cta .sub{@apply text-slate-300 mx-auto}
+ details{@apply bg-white border border-slate-200 rounded-2xl px-[22px] py-[18px] mb-3 shadow-sm}
+ summary{@apply font-bold cursor-pointer text-navy}
+ table{@apply w-full border-collapse bg-white rounded-card overflow-hidden shadow-card text-sm}
+ th{@apply bg-navy text-white text-left px-4 py-3.5 text-[13px] uppercase tracking-wide}
+ td{@apply px-4 py-3.5 border-b border-slate-100}
+ tr:hover td{@apply bg-slate-50}
+ footer{@apply text-center text-slate-400 text-sm px-[5%] py-11 border-t border-slate-200 bg-white mt-5}
+ footer a{@apply text-slate-500 font-semibold}
+}
+</style>
+<style>
+/* Critical fallback: same visual system if Tailwind CDN fails */
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0f172a;background:#f6f8fc;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#2563eb;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:#071633;margin:0 0 12px}
+h2{font-size:30px;font-weight:700;letter-spacing:-.02em;color:#071633;margin:0 0 8px}
+h3{color:#071633;font-weight:600}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 5%;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:50}
+.logo{font-size:22px;font-weight:800;letter-spacing:-.02em;color:#071633;white-space:nowrap}.logo span{color:#10b981}
+.navlinks{display:none;gap:24px;flex-wrap:wrap}.navlinks a{color:#334155;font-weight:600;font-size:14px}
+@media(min-width:768px){.navlinks{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:12px;padding:12px 24px;font-size:14px;font-weight:700;color:#fff!important;box-shadow:0 8px 20px rgba(16,185,129,.35);background:linear-gradient(135deg,#10b981,#059669);transition:transform .15s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:92px 5% 72px;background:radial-gradient(900px 420px at 85% -10%,rgba(16,185,129,.45),transparent 60%),radial-gradient(700px 380px at 10% 110%,rgba(37,99,235,.55),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+.hero h1{color:#fff;font-size:58px;line-height:1.06;max-width:900px;margin:20px auto}
+.hero p{color:#cbd5e1;font-size:19px;max-width:720px;margin:0 auto 32px}
+.eyebrow{display:inline-flex;border-radius:999px;border:1px solid rgba(52,211,153,.4);background:rgba(16,185,129,.15);padding:6px 16px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#a7f3d0}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:48px}
+.stat{min-width:160px;border-radius:16px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.1);padding:18px 32px;backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em}.stat span{font-size:13px;color:#cbd5e1}
+.wrap{max-width:1060px;margin:0 auto;padding:60px 5%}
+.sub{color:#64748b;font-size:17px;margin:0 0 28px;max-width:760px}
+.panel{border-radius:18px;border:1px solid #e2e8f0;background:#fff;padding:10px 24px;box-shadow:0 10px 30px rgba(7,22,51,.08)}
+.row{display:flex;flex-direction:column;gap:8px;padding:18px 6px;border-bottom:1px solid #f1f5f9;border-radius:8px}
+.row:last-child{border-bottom:0}.row:hover{background:#f8fafc}
+@media(min-width:768px){.row{flex-direction:row;align-items:center;justify-content:space-between;gap:18px}}
+.muted{color:#64748b;font-size:14px}
+.right{font-weight:700;color:#071633;white-space:nowrap}
+@media(min-width:768px){.right{text-align:right}}
+.badge{display:inline-flex;border-radius:999px;background:#dbeafe;padding:2px 12px;font-size:12px;font-weight:700;color:#1d4ed8}
+.badge.hot{background:#fee2e2;color:#b91c1c}
+.grid,.feat{display:grid;gap:18px}
+.feat{margin:8px 0 52px}
+@media(min-width:640px){.grid,.feat{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid,.feat{grid-template-columns:repeat(3,1fr)}}
+.card{border-radius:18px;border:1px solid #e2e8f0;background:#fff;padding:22px;box-shadow:0 10px 30px rgba(7,22,51,.08);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-4px);border-color:#bfdbfe}
+.cta{text-align:center;color:#fff;border-radius:22px;padding:52px 24px;margin-top:52px;box-shadow:0 10px 30px rgba(7,22,51,.08);background:radial-gradient(600px 260px at 50% -40%,rgba(16,185,129,.35),transparent),linear-gradient(135deg,#071633,#0b2a5b)}
+.cta h2{color:#fff}.cta .sub{color:#cbd5e1;margin-left:auto;margin-right:auto}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px 22px;margin-bottom:12px;box-shadow:0 1px 3px rgba(7,22,51,.06)}
+summary{font-weight:700;cursor:pointer;color:#071633}
+footer{text-align:center;color:#94a3b8;font-size:14px;padding:44px 5%;border-top:1px solid #e2e8f0;background:#fff;margin-top:20px}
+footer a{color:#64748b;font-weight:600}
+@media(max-width:767px){.hero{padding:64px 5%}.hero h1{font-size:36px}h1{font-size:30px}.wrap{padding:44px 5%}.stat{flex:1;min-width:140px}}
+/* Demo / steps / scenarios */
+.demo{background:linear-gradient(135deg,#071633,#0b2a5b);border-radius:22px;padding:28px;color:#fff;box-shadow:0 20px 50px rgba(7,22,51,.25);margin:8px 0 52px}
+.demo .bar{display:flex;gap:8px;margin-bottom:18px}.demo .dot{width:11px;height:11px;border-radius:50%}
+.demo-grid{display:grid;gap:16px}@media(min-width:900px){.demo-grid{grid-template-columns:1.3fr 1fr}}
+.demo-card{background:rgba(255,255,255,.97);color:#0f172a;border-radius:16px;padding:18px}
+.demo-card h3{margin:0 0 12px;font-size:16px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid #cbd5e1;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;color:#334155}
+.chip.on{background:#10b981;border-color:#10b981;color:#fff}
+.drow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #f1f5f9;font-size:14px}
+.drow:last-child{border:0}
+.steps{display:grid;gap:18px;margin:8px 0 52px}@media(min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(7,22,51,.08)}
+.step .num{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px}
+.scen{display:grid;gap:18px;margin:8px 0 52px}@media(min-width:900px){.scen{grid-template-columns:repeat(3,1fr)}}
+.scen .card{padding:0;overflow:hidden}
+.scen img{width:100%;height:150px;object-fit:cover;display:block;background:linear-gradient(135deg,#0b2a5b,#10b981)}
+.scen .body{padding:20px}
+.tag{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700;margin-bottom:10px}
+.testi-summary{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:18px 0;box-shadow:0 10px 30px rgba(7,22,51,.08)}
+.testi-summary .score{font-size:40px;font-weight:800;color:#071633}
+.stars{color:#f59e0b;letter-spacing:2px;font-size:18px}
+.testi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0 8px}
+.tcard{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(7,22,51,.08)}
+.tcard p{color:#475569;margin:10px 0 14px}
+.twho{display:flex;gap:12px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#10b981,#0b2a5b);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.twho b{color:#071633}.twho span{display:block;color:#64748b;font-size:13px}
+.fineprint{color:#94a3b8;font-size:12px;margin:6px 0 0}
+</style>
+<style>
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.card,.pcard,.tcard,.fcard{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.pcard:hover,.tcard:hover,.fcard:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(7,22,51,.14)}
+.btn{transition:transform .15s ease,box-shadow .15s ease}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.pricegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:28px 0}
+.pcard{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:26px;position:relative}
+.pcard.pop{border:2px solid #10b981;box-shadow:0 18px 44px rgba(16,185,129,.20)}
+.popbadge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-size:12px;font-weight:800;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.pname{font-weight:800;color:#071633;font-size:18px}.pprice{font-size:40px;font-weight:800;color:#071633;margin:10px 0 0}.pprice span{font-size:15px;color:#64748b;font-weight:600}
+.pannual{color:#059669;font-weight:700;font-size:14px;margin:2px 0 14px}
+.plist{list-style:none;padding:0;margin:0 0 20px;color:#334155;font-size:14.5px}
+.plist li{padding:6px 0 6px 26px;position:relative}.plist li:before{content:"✓";position:absolute;left:0;color:#10b981;font-weight:800}
+.plist li.off{color:#94a3b8}.plist li.off:before{content:"—";color:#cbd5e1}
+.pcard .btn{display:block;text-align:center}
+.featgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:28px 0}
+.fcard{background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden}
+.fcard img{width:100%;height:170px;object-fit:cover;display:block;background:linear-gradient(135deg,#071633,#10b981)}
+.fbody{padding:22px}.fbody b{color:#071633;font-size:18px}
+.pagehero2{color:#fff;text-align:center;padding:64px 5% 54px;background:radial-gradient(800px 340px at 85% -20%,rgba(16,185,129,.45),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+.pagehero2 h1{color:#fff}.pagehero2 p{color:#cbd5e1;max-width:680px;margin:0 auto}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style></head><body>
+<nav><a href="index.html" style="text-decoration:none"><div class="logo">Grant<span>Signal</span></div></a><div class="navlinks"><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="grants-for-startups.html">Grants</a><a href="startup-accelerators.html">Accelerators</a><a href="pre-seed-investors.html">Pre-Seed Investors</a><a href="proptech-investors.html">PropTech</a><a href="construction-investors.html">Construction Tech</a></div><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Get the full list</a></nav>
+<section class="pagehero2"><div class="eyebrow">Pricing</div><h1>Pay for deadlines you would have missed</h1><p>Early access — join the waitlist. No payment, no card required today. Plans launch with the full database: 27 curated grants, 578 pitch links, 124,988 investors tracked.</p></section>
+<div class="wrap"><div class="pricegrid"><div class="pcard"><div class="pname">Free</div><div class="pprice">$0<span>/mo</span></div><div class="pannual">Free forever</div><ul class="plist"><li class="">5 grants closing soon</li><li class="">Weekly deadline digest</li><li class="">Browse PropTech & construction lists</li><li class="">Masked investor preview</li><li class="off">Full grant table & reminders</li><li class="off">Investor exports</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard"><div class="pname">Starter</div><div class="pprice">$59<span>/mo</span></div><div class="pannual">or $349/year — save 51%</div><ul class="plist"><li class="">Full grant & accelerator table</li><li class="">Deadline reminders before closing</li><li class="">578 direct pitch links</li><li class="">Export 100 investors / month</li><li class="">Save favorites</li><li class="off">Follow-up tracker</li><li class="off">Cold email templates</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard pop"><div class=popbadge>Most popular</div><div class="pname">Growth</div><div class="pprice">$99<span>/mo</span></div><div class="pannual">or $499/year — save 58%</div><ul class="plist"><li class="">Everything in Starter</li><li class="">Export 500 investors / month</li><li class="">Follow-up tracker</li><li class="">Cold email templates</li><li class="">Vertical lists: PropTech 1,946 · Construction 824</li><li class="">Priority weekly updates</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard"><div class="pname">Scale</div><div class="pprice">$349<span>/mo</span></div><div class="pannual">or $2,099/year — save 50%</div><ul class="plist"><li class="">Everything in Growth</li><li class="">Export 1,200 investors / month</li><li class="">Advanced outreach workflow</li><li class="">Team workspace</li><li class="">Priority support</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div></div>
+<p class="fineprint" style="text-align:center">Early access pricing. Joining the waitlist is free — we email you before any charge. Cancel anytime once paid plans launch.</p>
+<div class="cta"><h2>Your next deadline is closer than you think</h2><p class="sub">Join the free list and get the full grant table plus a weekly reminder before every closing date.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist — free</a></div></div>
+<footer>GrantSignal · Updated 2026-12-20 · Deadlines verified against official listings · Tracked since 2026-12-19 · Last confirmed 2026-12-20 · <a href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Claim / correct this listing</a></footer><script>
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('h2,.card,.panel,.tcard,.pcard,.fcard,.dash,.scard').forEach(function(e){e.classList.add('reveal')});
+if(rm||!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+// count-up stats
+document.querySelectorAll('.stat b').forEach(function(b){var t=b.textContent.replace(/,/g,''),n=parseInt(t,10);if(isNaN(n))return;var s=null;
+function step(ts){if(!s)s=ts;var p=Math.min((ts-s)/1200,1);b.textContent=Math.round(n*p).toLocaleString('en-US');if(p<1)requestAnimationFrame(step)}
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(b)});
+})();
+</script></body></html>

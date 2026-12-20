@@ -130,8 +130,31 @@ footer a{color:#64748b;font-weight:600}
 .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#10b981,#0b2a5b);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
 .twho b{color:#071633}.twho span{display:block;color:#64748b;font-size:13px}
 .fineprint{color:#94a3b8;font-size:12px;margin:6px 0 0}
+<style>
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.card,.pcard,.tcard,.fcard{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.pcard:hover,.tcard:hover,.fcard:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(7,22,51,.14)}
+.btn{transition:transform .15s ease,box-shadow .15s ease}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.pricegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:28px 0}
+.pcard{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:26px;position:relative}
+.pcard.pop{border:2px solid #10b981;box-shadow:0 18px 44px rgba(16,185,129,.20)}
+.popbadge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-size:12px;font-weight:800;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.pname{font-weight:800;color:#071633;font-size:18px}.pprice{font-size:40px;font-weight:800;color:#071633;margin:10px 0 0}.pprice span{font-size:15px;color:#64748b;font-weight:600}
+.pannual{color:#059669;font-weight:700;font-size:14px;margin:2px 0 14px}
+.plist{list-style:none;padding:0;margin:0 0 20px;color:#334155;font-size:14.5px}
+.plist li{padding:6px 0 6px 26px;position:relative}.plist li:before{content:"✓";position:absolute;left:0;color:#10b981;font-weight:800}
+.plist li.off{color:#94a3b8}.plist li.off:before{content:"—";color:#cbd5e1}
+.pcard .btn{display:block;text-align:center}
+.featgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:28px 0}
+.fcard{background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden}
+.fcard img{width:100%;height:170px;object-fit:cover;display:block;background:linear-gradient(135deg,#071633,#10b981)}
+.fbody{padding:22px}.fbody b{color:#071633;font-size:18px}
+.pagehero2{color:#fff;text-align:center;padding:64px 5% 54px;background:radial-gradient(800px 340px at 85% -20%,rgba(16,185,129,.45),transparent 60%),linear-gradient(135deg,#071633,#0b2a5b)}
+.pagehero2 h1{color:#fff}.pagehero2 p{color:#cbd5e1;max-width:680px;margin:0 auto}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
 </style></head><body>
-<nav><a href="index.html" style="text-decoration:none"><div class="logo">Grant<span>Signal</span></div></a><div class="navlinks"><a href="grants-for-startups.html">Grants</a><a href="startup-accelerators.html">Accelerators</a><a href="pre-seed-investors.html">Pre-Seed Investors</a><a href="proptech-investors.html">PropTech</a><a href="construction-investors.html">Construction Tech</a></div><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Get the full list</a></nav>
+<nav><a href="index.html" style="text-decoration:none"><div class="logo">Grant<span>Signal</span></div></a><div class="navlinks"><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="grants-for-startups.html">Grants</a><a href="startup-accelerators.html">Accelerators</a><a href="pre-seed-investors.html">Pre-Seed Investors</a><a href="proptech-investors.html">PropTech</a><a href="construction-investors.html">Construction Tech</a></div><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Get the full list</a></nav>
 <section class="hero"><div class="eyebrow">Grants · Accelerators · Investors</div>
 <h1>Fundraising starts with the right deadline — and the right door to knock on</h1>
 <p>We track 27 founder-relevant grants and accelerators by closing date, and 124,988 investors with 578 verified direct pitch links — so you spend your time applying, not searching.</p>
@@ -181,11 +204,22 @@ footer a{color:#64748b;font-weight:600}
 <div class="tcard"><div class="stars">★★★★★</div><p>“Clear eligibility notes and official links for every program. I applied to three grants in one afternoon.”</p><div class="twho"><div class="avatar">LN</div><div><b>Lena N.</b><span>Accelerator applicant</span></div></div></div>
 <div class="tcard"><div class="stars">★★★★★</div><p>“Deadlines, pitch links and investor filters in one place. It replaced three spreadsheets and a lot of FOMO.”</p><div class="twho"><div class="avatar">MP</div><div><b>Marco P.</b><span>Seed-stage founder</span></div></div></div>
 </div><p class="fineprint">Illustrative examples based on founder scenarios.</p>
-<h2 style="margin-top:48px">Frequently asked questions</h2><p class="sub">Straight answers, no fine print.</p>
+<h2 style="margin-top:48px">Simple pricing, early access</h2><p class="sub">Free to start. Paid plans from $59/mo — join the waitlist, no card required.</p><div class="pricegrid"><div class="pcard"><div class="pname">Free</div><div class="pprice">$0<span>/mo</span></div><div class="pannual">Free forever</div><ul class="plist"><li class="">5 grants closing soon</li><li class="">Weekly deadline digest</li><li class="">Browse PropTech & construction lists</li><li class="">Masked investor preview</li><li class="off">Full grant table & reminders</li><li class="off">Investor exports</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard"><div class="pname">Starter</div><div class="pprice">$59<span>/mo</span></div><div class="pannual">or $349/year — save 51%</div><ul class="plist"><li class="">Full grant & accelerator table</li><li class="">Deadline reminders before closing</li><li class="">578 direct pitch links</li><li class="">Export 100 investors / month</li><li class="">Save favorites</li><li class="off">Follow-up tracker</li><li class="off">Cold email templates</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard pop"><div class=popbadge>Most popular</div><div class="pname">Growth</div><div class="pprice">$99<span>/mo</span></div><div class="pannual">or $499/year — save 58%</div><ul class="plist"><li class="">Everything in Starter</li><li class="">Export 500 investors / month</li><li class="">Follow-up tracker</li><li class="">Cold email templates</li><li class="">Vertical lists: PropTech 1,946 · Construction 824</li><li class="">Priority weekly updates</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div><div class="pcard"><div class="pname">Scale</div><div class="pprice">$349<span>/mo</span></div><div class="pannual">or $2,099/year — save 50%</div><ul class="plist"><li class="">Everything in Growth</li><li class="">Export 1,200 investors / month</li><li class="">Advanced outreach workflow</li><li class="">Team workspace</li><li class="">Priority support</li></ul><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Join the waitlist</a></div></div><p style="text-align:center"><a href="pricing.html">See full pricing →</a> · <a href="features.html">Explore features →</a></p><h2 style="margin-top:48px">Frequently asked questions</h2><p class="sub">Straight answers, no fine print.</p>
 <details><summary>Is the grant list really free?</summary><p class="muted">Yes. The five nearest deadlines are public, and the full 27-program table with weekly reminders is free in exchange for your email. No card required.</p></details>
 <details><summary>How are deadlines verified?</summary><p class="muted">Each program is checked against its official listing, and expired programs are removed from the table. The page shows the last update date in the footer.</p></details>
 <details><summary>What does the investor database include?</summary><p class="muted">124,988 tracked investors and firms, with a curated core layer scored on activity, stage, focus and contactability — including 578 direct pitch submission links.</p></details>
 <details><summary>Who is this for?</summary><p class="muted">Pre-seed and seed founders — especially in PropTech, construction tech and real estate — who want grants, accelerators and investors in one weekly brief instead of three spreadsheets.</p></details>
 <div class="cta"><h2>Your next deadline is closer than you think</h2><p class="sub">Join the free list and get the full grant table plus a weekly reminder before every closing date.</p>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Get the full list — free</a></div></div>
-<footer>GrantSignal · Updated 2026-12-20 · Deadlines verified against official listings · Tracked since 2026-12-19 · Last confirmed 2026-12-20 · <a href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Claim / correct this listing</a></footer></body></html>
+<footer>GrantSignal · Updated 2026-12-20 · Deadlines verified against official listings · Tracked since 2026-12-19 · Last confirmed 2026-12-20 · <a href="https://docs.google.com/forms/d/e/1FAIpQLScXjeX0mwyN-EWip_x9hnLDXzDn5Won9UtIk5CbRIh7WuhujQ/viewform">Claim / correct this listing</a></footer><script>
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('h2,.card,.panel,.tcard,.pcard,.fcard,.dash,.scard').forEach(function(e){e.classList.add('reveal')});
+if(rm||!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+// count-up stats
+document.querySelectorAll('.stat b').forEach(function(b){var t=b.textContent.replace(/,/g,''),n=parseInt(t,10);if(isNaN(n))return;var s=null;
+function step(ts){if(!s)s=ts;var p=Math.min((ts-s)/1200,1);b.textContent=Math.round(n*p).toLocaleString('en-US');if(p<1)requestAnimationFrame(step)}
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(b)});
+})();
+</script></body></html>
